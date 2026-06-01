@@ -1,0 +1,49 @@
+product_id,product_name,category,brand,unit_price,unit_cost,margin_pct
+1,Laptop,Electronics,TechPro,1292.88,743.19,42.5
+2,Smartphone,Electronics,CoreTech,679.76,337.98,50.3
+3,Headphones,Electronics,SmartEdge,352.39,142.17,59.7
+4,Tablet,Electronics,CoreTech,1047.57,559.42,46.6
+5,Smartwatch,Electronics,CoreTech,390.34,177.45,54.5
+6,Camera,Electronics,EliteGear,1002.56,405.05,59.6
+7,Speaker,Electronics,SmartEdge,1269.0,777.28,38.7
+8,Monitor,Electronics,CoreTech,760.82,410.09,46.1
+9,T-Shirt,Clothing,UrbanStyle,98.93,48.9,50.6
+10,Jeans,Clothing,TrendWear,66.45,42.45,36.1
+11,Dress,Clothing,FashionHub,113.6,55.0,51.6
+12,Jacket,Clothing,ClassicFit,170.67,65.66,61.5
+13,Sneakers,Clothing,TrendWear,239.73,131.42,45.2
+14,Boots,Clothing,ClassicFit,178.79,100.38,43.9
+15,Hoodie,Clothing,ModernLine,212.43,129.41,39.1
+16,Suit,Clothing,TrendWear,111.82,47.02,58.0
+17,Sofa,Home & Garden,NatureDecor,228.98,94.92,58.5
+18,Lamp,Home & Garden,ComfortZone,67.43,39.21,41.9
+19,Rug,Home & Garden,NatureDecor,546.49,258.69,52.7
+20,Curtains,Home & Garden,HomeEssentials,351.66,150.58,57.2
+21,Plant Pot,Home & Garden,ComfortZone,229.29,130.34,43.2
+22,Bookshelf,Home & Garden,NatureDecor,516.29,187.77,63.6
+23,Mirror,Home & Garden,LivingSpace,339.65,177.21,47.8
+24,Cushion,Home & Garden,HomeEssentials,438.09,255.79,41.6
+25,Yoga Mat,Sports,SportZone,284.88,152.12,46.6
+26,Dumbbells,Sports,ActiveLife,47.47,24.3,48.8
+27,Running Shoes,Sports,SportZone,242.7,91.52,62.3
+28,Cycling Helmet,Sports,ProAthlete,274.55,159.25,42.0
+29,Tennis Racket,Sports,PeakPerform,28.4,10.36,63.5
+30,Football,Sports,PeakPerform,115.01,47.1,59.0
+31,Gym Bag,Sports,PeakPerform,253.06,118.6,53.1
+32,Protein Powder,Sports,SportZone,94.15,37.51,60.2
+33,Moisturiser,Beauty,PureSkin,55.07,22.84,58.5
+34,Lipstick,Beauty,GlowUp,141.48,51.05,63.9
+35,Perfume,Beauty,RadiantCare,115.23,58.53,49.2
+36,Foundation,Beauty,PureSkin,64.51,31.96,50.5
+37,Serum,Beauty,PureSkin,48.2,17.22,64.3
+38,Mascara,Beauty,NaturalGlow,12.8,7.36,42.5
+39,Shampoo,Beauty,LuxeBeauty,101.05,39.34,61.1
+40,Face Mask,Beauty,RadiantCare,130.4,48.63,62.7
+41,Python Programming,Books,LightReader,38.33,22.18,42.1
+42,Data Science Handbook,Books,KnowledgeHub,8.85,5.07,42.7
+43,Business Strategy,Books,KnowledgeHub,33.4,13.21,60.4
+44,Fiction Novel,Books,KnowledgeHub,41.29,16.86,59.2
+45,Self-Help,Books,LightReader,44.09,25.81,41.5
+46,History,Books,MindBridge,29.52,10.54,64.3
+47,Science,Books,KnowledgeHub,27.27,10.36,62.0
+48,Biography,Books,PenguinPress,27.8,12.16,56.3
